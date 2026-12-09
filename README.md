@@ -8,6 +8,7 @@ Master 2 SDSI, Cloud & IoT module, 2025/2026.
 https://github.com/user-attachments/assets/95c1b55c-c0df-4d1e-a4ab-9d0331082f78
 
 
+[Higher quality version](docs/videos/smart-home-demo-hq.mp4)
 ## Architecture
 
 ```mermaid
