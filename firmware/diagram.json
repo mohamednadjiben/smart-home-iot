@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "author": "Groups 1 and 3 - Security and Environment",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-pir-motion-sensor", "id": "pir1", "top": -120, "left": -190, "attrs": {} },
+    { "type": "wokwi-slide-switch", "id": "sw1", "top": 120, "left": -190, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": 240, "left": -170, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 190, "left": -130, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -130, "left": 230, "attrs": {} },
+    { "type": "wokwi-gas-sensor", "id": "gas1", "top": 20, "left": 260, "attrs": {} },
+    { "type": "wokwi-led", "id": "led2", "top": 240, "left": 250, "attrs": { "color": "orange" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 190, "left": 210, "rotate": 90, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+
+    [ "pir1:VCC", "esp:5V", "red", [] ],
+    [ "pir1:OUT", "esp:27", "green", [] ],
+    [ "pir1:GND", "esp:GND.1", "black", [] ],
+    [ "sw1:2", "esp:26", "green", [] ],
+    [ "sw1:1", "esp:GND.1", "black", [] ],
+    [ "esp:25", "r1:1", "orange", [] ],
+    [ "r1:2", "led1:A", "orange", [] ],
+    [ "led1:C", "esp:GND.1", "black", [] ],
+
+    [ "dht1:VCC", "esp:3V3", "red", [] ],
+    [ "dht1:GND", "esp:GND.1", "black", [] ],
+    [ "dht1:SDA", "esp:15", "green", [] ],
+    [ "gas1:VCC", "esp:3V3", "red", [] ],
+    [ "gas1:GND", "esp:GND.1", "black", [] ],
+    [ "gas1:AOUT", "esp:34", "green", [] ],
+    [ "esp:33", "r2:1", "gold", [] ],
+    [ "r2:2", "led2:A", "gold", [] ],
+    [ "led2:C", "esp:GND.1", "black", [] ]
+  ],
+  "dependencies": {}
+}
