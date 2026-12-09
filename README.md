@@ -3,6 +3,10 @@
 A simulated smart home built end to end: one ESP32 (Wokwi) publishes security and environment data over MQTT/TLS to AWS, which stores it, sends e-mail alerts and feeds Grafana dashboards.
 
 Master 2 SDSI, Cloud & IoT module, 2025/2026.
+## Demo
+
+https://github.com/user-attachments/assets/95c1b55c-c0df-4d1e-a4ab-9d0331082f78
+
 
 ## Architecture
 
